@@ -1,85 +1,25 @@
-<!-- ============================================================ -->
-<!--                  LALIT PATIL • GITHUB PROFILE                -->
-<!-- ============================================================ -->
+# Lalit S. Patil
 
-<!-- =========================== HERO =========================== -->
+I build software for real-time booking, train classifiers and use SQL to understand customer behaviour. I'm completing a B.Tech in Artificial Intelligence and Data Science at K. K. Wagh Institute of Engineering Education and Research in Nashik.
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=venom&height=300&text=LALIT%20PATIL&fontSize=68&fontColor=00FF88&animation=twinkling&stroke=00D9FF&strokeWidth=1&color=0:020617,25:06131F,55:0B1729,80:111827,100:1E1042"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://capsule-render.vercel.app/api?type=venom&height=300&text=LALIT%20PATIL&fontSize=68&fontColor=071A12&animation=twinkling&stroke=00A87A&strokeWidth=1&color=0:F8FAFC,30:E0F2FE,60:DCFCE7,100:EDE9FE"
-    />
-    <img
-      src="https://capsule-render.vercel.app/api?type=venom&height=300&text=LALIT%20PATIL&fontSize=68&fontColor=00FF88&animation=twinkling&stroke=00D9FF&strokeWidth=1&color=0:020617,25:06131F,55:0B1729,80:111827,100:1E1042"
-      width="100%"
-      alt="Lalit Patil"
-    />
-  </picture>
-</p>
+**Available immediately for internships and full-time roles. Graduating in April 2027.**
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2200&pause=700&color=00FF88&center=true&vCenter=true&width=1000&height=70&lines=%5B+SYSTEM+ONLINE+%5D;%24+whoami+%E2%86%92+Lalit+Patil;AI+Engineer+%7C+Full-Stack+Developer+%7C+Builder;GenAI+%7C+LLMs+%7C+Multi-Agent+Systems;Turning+real-world+problems+into+intelligent+systems;%24+git+status+%E2%86%92+building+something+next..."
-    alt="Typing animation"
-  />
-</p>
+[Portfolio](https://lalit-patil-portfolio.vercel.app/) · [Résumé](https://lalit-patil-portfolio.vercel.app/assets/Lalit_Patil_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lalit-patil-66675735a/) · [Live retail dashboard](https://lalit25825.github.io/RetailPulse/)
 
-<p align="center">
-  <a href="https://github.com/lalit25825">
-    <img src="https://img.shields.io/badge/GITHUB-0B1120?style=for-the-badge&logo=github&logoColor=00FF88&labelColor=020617" />
-  </a>
-  <a href="https://lalit-patil-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0B1120?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=020617" />
-  </a>
-  <a href="mailto:lalitpatil25825@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT-0B1120?style=for-the-badge&logo=gmail&logoColor=7C3AED&labelColor=020617" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=lalit25825&label=PROFILE%20VIEWS&color=00FF88&style=for-the-badge&labelColor=020617" />
-</p>
+## Selected projects
 
-<br />
+| Project | Engineering question | Evidence |
+| --- | --- | --- |
+| [OrbitCover](https://github.com/lalit25825/OrbitCover) | Can a frozen CNN distinguish 10 types of land cover? | [92.81% macro F1](https://github.com/lalit25825/OrbitCover/blob/main/metrics.json) on 4,050 held-out satellite tiles. |
+| [SeatRush](https://github.com/lalit25825/SeatRush) | What happens when 100 requests compete for one seat? | [Nine C# integration tests](https://github.com/lalit25825/SeatRush/actions) including a race with one successful hold and 99 conflicts. |
+| [RetailPulse](https://github.com/lalit25825/RetailPulse) | How much revenue remains after credits? | [SQL analysis](https://github.com/lalit25825/RetailPulse/blob/main/views.sql) of 541,909 invoice lines, a [workbook](https://github.com/lalit25825/RetailPulse/blob/main/reports/RetailPulse.xlsx) and an [interactive report](https://lalit25825.github.io/RetailPulse/). |
+| [IntentDesk](https://github.com/lalit25825/IntentDesk) | When should a support message go to a person? | A MiniLM and TF-IDF classifier flagged 121 of 3,080 [test messages](https://github.com/lalit25825/IntentDesk/blob/main/metrics.json) for review. |
+| [AgriTwin](https://github.com/lalit25825/AgriTwin) | How can farmers coordinate harvest timing, prices and logistics? | A team project with FastAPI, PostgreSQL, role-based access and specialist agents. |
 
-<!-- ======================= PROFILE HUD ======================== -->
+## Background
 
-<table align="center" width="96%">
-<tr>
-<td width="28%" align="center" valign="middle">
+- Machine Learning and Data Science Intern at Sumago Infotech, March 2026. Worked on a Python image classification pipeline.
+- First place in Code Relay at KKWIEER and third place in the 2026 AI and Innovation Sprints.
+- Team lead on AgriTwin and KRISHIMENT, two agriculture projects connecting farmers with other participants in the supply chain.
 
-<img
-  src="https://github.com/lalit25825.png?size=500"
-  width="220"
-  alt="Lalit Patil"
-/>
-
-<br />
-
-<img src="https://img.shields.io/badge/4TH%20YEAR-00FF88?style=flat-square&logoColor=black" />
-<img src="https://img.shields.io/badge/AI%20%26%20DS-00D9FF?style=flat-square&logoColor=black" />
-
-<br /><br />
-
-<code>NASHIK // INDIA</code>
-
-</td>
-
-<td width="72%" valign="top">
-
-<h2>⚡ IDENTITY MATRIX</h2>
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│ USER       →  Lalit Patil                                    │
-│ ROLE       →  AI Engineer / Full-Stack Developer / Builder  │
-│ DEGREE     →  B.Tech Artificial Intelligence & Data Science │
-│ YEAR       →  4th Year                                      │
-│ LOCATION   →  Nashik, Maharashtra, India                    │
-│                                                              │
-│ CORE       →  AI / ML / GenAI / Multi-Agent Systems         │
-│ BUILD      →  Full-Stack / Data / IoT / AgriTech           │
-│ MODE       →  Learn → Build → Break → Improve               │
-└──────────────────────────────────────────────────────────────┘
+The benchmark projects include data sources, test results and instructions for reproducing the experiments. I use AI-assisted development tools for implementation and testing.
