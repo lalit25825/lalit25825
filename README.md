@@ -4,7 +4,7 @@ I build software for real-time booking, train classifiers and use SQL to underst
 
 **Available immediately for internships and full-time roles. Graduating in April 2027.**
 
-[Portfolio](https://lalit-patil-portfolio.vercel.app/) · [Résumé](https://lalit-patil-portfolio.vercel.app/assets/Lalit_Patil_Resume.pdf?v=37a720e761) · [LinkedIn](https://www.linkedin.com/in/lalit-patil-66675735a/) · [Live retail dashboard](https://lalit25825.github.io/RetailPulse/)
+[Portfolio](https://lalit-patil-portfolio.vercel.app/) · [Résumé](https://lalit-patil-portfolio.vercel.app/assets/Lalit_Patil_Resume.pdf?v=02bc52cdd9) · [LinkedIn](https://www.linkedin.com/in/lalit-patil-66675735a/) · [Live retail dashboard](https://lalit25825.github.io/RetailPulse/)
 
 ## Selected projects
 
