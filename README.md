@@ -4,15 +4,15 @@ I build software for real-time booking, train classifiers and use SQL to underst
 
 **Available immediately for internships and full-time roles. Graduating in April 2027.**
 
-[Portfolio](https://lalit-patil-portfolio.vercel.app/) · [Résumé](https://lalit-patil-portfolio.vercel.app/assets/Lalit_Patil_Resume.pdf?v=20261231b) · [LinkedIn](https://www.linkedin.com/in/lalit-patil-66675735a/) · [Live retail dashboard](https://lalit25825.github.io/RetailPulse/)
+[Portfolio](https://lalit-patil-portfolio.vercel.app/) · [Résumé](https://lalit-patil-portfolio.vercel.app/assets/Lalit_Patil_Resume.pdf?v=37a720e761) · [LinkedIn](https://www.linkedin.com/in/lalit-patil-66675735a/) · [Live retail dashboard](https://lalit25825.github.io/RetailPulse/)
 
 ## Selected projects
 
 | Project | Engineering question | Evidence |
 | --- | --- | --- |
-| [VisionTriage](https://github.com/lalit25825/VisionTriage) | Which garment images need human review? | [Adjust the cutoff](https://lalit-patil-portfolio.vercel.app/vision) on 10,000 test images. Overall accuracy was 91.13%. |
-| [AgriTwin](https://github.com/lalit25825/AgriTwin/tree/main/planner) | Where should eight farms ship their produce? | [Explore 1,353 simulations](https://lalit-patil-portfolio.vercel.app/dispatch) using historical prices, simulated freight and market limits. |
-| [KRISHIMENT](https://github.com/lalit25825/KRISHIMENT) | How many more shifts can a coordinated schedule cover? | [1,965 additional assignments](https://github.com/lalit25825/KRISHIMENT/blob/main/metrics.json) over nearest-first matching in 500 simulations. |
+| [VisionTriage](https://github.com/lalit25825/VisionTriage) | Which garment images need human review? | [Adjust the cutoff](https://lalit-patil-portfolio.vercel.app/vision) on 10,000 test images. Accuracy rose from 81.15% to 91.13%. |
+| [AgriTwin](https://github.com/lalit25825/AgriTwin/tree/main/planner) | Where should eight farms ship their produce? | [0.75% higher modeled net proceeds](https://lalit-patil-portfolio.vercel.app/dispatch) over the greedy baseline across 1,353 simulations. |
+| [KRISHIMENT](https://github.com/lalit25825/KRISHIMENT) | How many more shifts can a coordinated schedule cover? | [97.19% of simulated shifts filled](https://github.com/lalit25825/KRISHIMENT/blob/main/metrics.json), or 1,965 more than nearest-first matching across 500 days. |
 | [JavaForge](https://github.com/lalit25825/JavaForge) | Can a compiler simplify expressions and preserve results? | [22.71% fewer instructions](https://github.com/lalit25825/JavaForge/blob/main/metrics.json) and zero mismatches across 10,000 test cases. |
 | [OrbitCover](https://github.com/lalit25825/OrbitCover) | Can a frozen CNN distinguish 10 types of land cover? | [92.81% macro F1](https://github.com/lalit25825/OrbitCover/blob/main/metrics.json) on 4,050 held-out satellite tiles. |
 | [SeatRush](https://github.com/lalit25825/SeatRush) | What happens when 100 requests compete for one seat? | [Nine C# integration tests](https://github.com/lalit25825/SeatRush/actions) including a race with one successful hold and 99 conflicts. |
